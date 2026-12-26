@@ -2,6 +2,20 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
 
+    Demo d = new Demo();
+    //Demo d1 = new Demo(67.23,18.93);          //argument type mismatch
+
+//    d.fun(3.9,9.9);                           //argument type mismatch
+//      d1.fun(2,1);
+
+    // array
+    int [] arr = {12,67,90,34,55};
+
+    //for loop and iterating on an array --> this will generate an unchecked exception
+    for(int i = 0; i < 7; i++){
+        IO.println("value of each element : " + arr[i]);
+    }
+
     //throws in exception handling
     BankAccount bankAccount = new BankAccount();
     bankAccount.deposit(12000.00);
